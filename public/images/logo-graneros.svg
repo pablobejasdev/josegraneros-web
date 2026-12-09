@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <defs>
+    <radialGradient id="g06-naranja" cx="35%" cy="28%" r="74%">
+      <stop offset="0%" stop-color="#FC6719" />
+      <stop offset="56%" stop-color="#EE5308" />
+      <stop offset="100%" stop-color="#D14100" />
+    </radialGradient>
+    <clipPath id="clip06">
+      <circle cx="500" cy="500" r="442" />
+    </clipPath>
+    <filter id="sh06" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="5" dy="9" stdDeviation="4" flood-color="#13263A" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <!-- Base circular naranja #EE5308 con líneas sutiles azul #13263A y blanca separadas -->
+  <circle cx="500" cy="500" r="486" fill="url(#g06-naranja)" />
+
+  <!-- Corte diagonal limpio dentro del anillo interior -->
+  <g clip-path="url(#clip06)">
+    <polygon points="0,620 1000,320 1000,1000 0,1000" fill="#D44300" opacity="0.34" />
+  </g>
+
+  <!-- Línea circular blanca fina por fuera y línea azul aún más sutil por dentro, separadas -->
+  <circle cx="500" cy="500" r="465" fill="none" stroke="#FFFFFF" stroke-width="11" />
+  <circle cx="500" cy="500" r="446" fill="none" stroke="#13263A" stroke-width="7" />
+
+  <g transform="translate(500 500) rotate(-6)">
+    <!-- JOSE grande y robusto -->
+    <text x="0" y="-128" text-anchor="middle" font-family="'Roboto Black', 'Segoe UI Black', sans-serif" font-style="italic" font-size="136" font-weight="900" letter-spacing="6" fill="#FFF3D1" filter="url(#sh06)">JOSE</text>
+
+    <!-- GRANEROS protagonista bien encuadrado -->
+    <text x="-4" y="4" text-anchor="middle" font-family="'Roboto Black', 'Segoe UI Black', sans-serif" font-style="italic" font-size="138" font-weight="900" letter-spacing="-1" fill="#FFFFFF" filter="url(#sh06)">GRANEROS</text>
+
+    <!-- Trazo pincelado dorado -->
+    <path d="M -318,44 Q 0,14 322,36 Q 0,38 -318,56 Z" fill="#F5C242" />
+
+    <!-- Píldora azul #13263A -->
+    <rect x="-332" y="66" width="664" height="90" rx="45" fill="#13263A" />
+    <text x="0" y="129" text-anchor="middle" font-family="'Roboto Black', 'Segoe UI', sans-serif" font-style="italic" font-size="49" font-weight="900" letter-spacing="2" fill="#FFFFFF">DELEGADO COMUNAL</text>
+
+    <!-- 2027 de gran peso visual -->
+    <text x="0" y="286" text-anchor="middle" font-family="'Roboto Black', 'Segoe UI Black', sans-serif" font-style="italic" font-size="138" font-weight="900" letter-spacing="6" fill="#FFFFFF" filter="url(#sh06)">2027</text>
+
+    <!-- Subrayado pincelado fino -->
+    <path d="M -134,312 Q 4,298 142,308 Q 4,312 -134,322 Z" fill="#F5C242" />
+  </g>
+</svg>
